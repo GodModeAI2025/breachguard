@@ -131,7 +131,7 @@ For real assurance on production-critical systems, use breachguard as a *first p
 breachguard/
 ├── SKILL.md                              # Entrypoint
 ├── NOTICE                                # Attribution
-├── LICENSE                               # Apache-2.0
+├── LICENSE                               # MIT
 └── references/
     ├── methodology.md                    # 5-phase workflow + 6 principles
     ├── fp-verification.md                # 6 gates with TP/FP/UNCERTAIN verdicts
@@ -161,7 +161,7 @@ breachguard's false-positive verification model — the six-gate FP-check (Sink 
 
 ## License
 
-Apache-2.0. See `LICENSE`.
+Private research and training project. The original contributions to breachguard are available under the [MIT License](LICENSE). Any material from RepoLens retains its [Apache 2.0 license](LICENSES/Apache-2.0.txt). See the [attributions](NOTICE).
 
 ## Contributing
 

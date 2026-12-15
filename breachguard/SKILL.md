@@ -1,7 +1,7 @@
 ---
 name: breachguard
 description: "Security-first Multi-Lens-Code-Audit, 283 Lenses/27 Domaenen, Phasen-Workflow, FP-Gates. IMMER verwenden bei: Security-Review, Vuln-Scan, Secure-Code-Audit, CVE-Analyse, Supply-Chain-Risiko, Insecure Defaults, Fail-Open, Footgun-APIs, Haertung, Fix-Verifikation, Variant-Hunt, SQL-Injection, XSS, CSRF, Auth/Session, Authorization, Secrets, Crypto, Security-Headers, Data Exposure, Rate-Limit, Dependency-CVEs, 'Sicherheitsluecken pruefen'. Auch fuer breite Audits: Performance, Architecture, Code Quality, Testing, Documentation, API Design, Database, Concurrency, Error Handling, Observability, DevOps, Deployment, Frontend, UX, i18n, Compliance (GDPR/NIS2/KRITIS/DORA/WCAG), OSS-Readiness. 12 Modi (audit/triage/deep-audit/variant/verify-fix/bugfix/feature/discover/deploy/custom/opensource/content), 6 Rollen (Auditor/Developer/Architect/Reporter/Agent/Detector). NICHT fuer: Prompt-Injection (prompt-injection-scanner), Mobile-MASVS (owasp-mas), reine UX/Design (enbw-impeccable)."
-license: Apache-2.0
+license: MIT
 ---
 
 # breachguard — Security-first Multi-Lens-Code-Audit
@@ -295,4 +295,4 @@ Skill-Kontext entfernt.** Der Skill fuhrt **keine Shell-Kommandos aus** und
 
 ## Lizenz
 
-Apache-2.0. Siehe `LICENSE` und `NOTICE`.
+MIT für eigene Beiträge. Für übernommene Bestandteile gelten die in `NOTICE` genannten Bedingungen.
